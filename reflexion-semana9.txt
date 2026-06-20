@@ -1,0 +1,15 @@
+Las plataformas tecnológicas necesitan servidores estables porque muchas personas las usan al mismo tiempo.
+
+Si el servidor falla, los usuarios no pueden acceder a los servicios.
+
+La seguridad es importante para proteger la información.
+
+Los logs ayudan a detectar errores y mejorar el sistema.
+
+Un servidor bien configurado garantiza respuestas rápidas.
+
+Node.js permite crear servidores eficientes y fáciles de usar.
+
+La estabilidad evita interrupciones en el servicio.
+
+Por eso es importante mantener un control adecuado del servidor.
